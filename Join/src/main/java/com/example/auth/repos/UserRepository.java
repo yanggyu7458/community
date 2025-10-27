@@ -7,6 +7,10 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import com.example.auth.Entity.UserEntity;
 
 public interface UserRepository extends JpaRepository<UserEntity, Long>{
-    boolean existexistsByEmail(String email);
+    boolean existsByEmail(String email);
+    boolean existsByUserId(String userId);
+    boolean existsByNickname(String nickname);
     Optional<UserEntity> findByEmail(String email);
+    Optional<UserEntity> findByUserId(String userId);
+    Optional<UserEntity> findByNickname(String nickname);
 }
