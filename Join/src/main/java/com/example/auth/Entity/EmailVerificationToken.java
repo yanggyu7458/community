@@ -39,5 +39,6 @@ public class EmailVerificationToken {
     public boolean isExpired() { return LocalDateTime.now().isAfter(expiryDateTime); }
     public boolean isUsed() { return used; }
 
+    // setter 대신 토큰 사용 처리
     public void markAsUsed() { this.used = true; }
 }
